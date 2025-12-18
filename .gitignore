@@ -32,3 +32,6 @@ build/
 # Custom
 .pub/
 coverage/
+
+# FVM Version Cache
+.fvm/
